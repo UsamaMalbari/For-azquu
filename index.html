@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For Azquu 💗</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Poppins,system-ui,sans-serif;color:#fff;min-height:100vh;min-height:100dvh;overflow-x:hidden;
+  background:linear-gradient(-45deg,#1a0b2e,#4a1248,#8e2457,#2b1055);background-size:400% 400%;animation:bg 14s ease infinite}
+@keyframes bg{0%,100%{background-position:0 50%}50%{background-position:100% 50%}}
+#sky{position:fixed;inset:0;pointer-events:none;z-index:0}
+main{position:relative;z-index:1;min-height:100vh;min-height:100dvh;display:flex;align-items:center;justify-content:center;padding:20px}
+.card{display:none;width:100%;max-width:420px;text-align:center;padding:38px 24px;border-radius:30px;
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  box-shadow:0 20px 60px rgba(0,0,0,.35),0 0 40px rgba(255,105,170,.2)}
+.card.on{display:block;animation:in .8s cubic-bezier(.2,.9,.3,1.2) both}
+@keyframes in{from{opacity:0;transform:translateY(40px) scale(.92)}to{opacity:1;transform:none}}
+h1,h2{font-family:'Dancing Script',cursive;font-weight:700;line-height:1.25;text-shadow:0 0 22px rgba(255,130,190,.8)}
+h1{font-size:2.9rem}h2{font-size:2.1rem}
+p{margin-top:12px;font-weight:300;line-height:1.7}
+.big{font-size:4.6rem;display:inline-block;animation:beat 1.3s infinite;margin-bottom:8px}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.18)}30%{transform:scale(1)}45%{transform:scale(1.12)}}
+.rise{opacity:0;animation:rise .9s ease forwards}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+button{font:600 1rem Poppins,system-ui,sans-serif;border:0;cursor:pointer;border-radius:50px;padding:14px 30px;margin:20px 6px 0;
+  color:#fff;background:linear-gradient(135deg,#ff5f9e,#ff8fab);box-shadow:0 8px 24px rgba(255,95,158,.45);transition:transform .25s}
+button:hover{transform:translateY(-3px) scale(1.04)}button:active{transform:scale(.95)}
+button.ghost{background:rgba(255,255,255,.12);box-shadow:none;font-weight:400;font-size:.9rem}
+input{width:100%;margin-top:20px;padding:15px;border-radius:50px;border:2px solid rgba(255,255,255,.3);background:rgba(0,0,0,.25);
+  color:#fff;text-align:center;font-size:1.3rem;letter-spacing:4px;outline:none}
+input:focus{border-color:#ff8fab;box-shadow:0 0 18px rgba(255,143,171,.6)}
+input::placeholder{color:rgba(255,255,255,.4)}
+.hint{font-size:.9rem;opacity:.85}
+#err{min-height:28px;color:#ffd0e0;font-weight:600}
+.shake{animation:shake .5s!important}
+@keyframes shake{20%,60%{transform:translateX(-12px)}40%,80%{transform:translateX(12px)}}
+.cry{font-size:5rem;animation:cry 1s ease-in-out infinite;display:inline-block}
+@keyframes cry{50%{transform:translateY(8px) rotate(-7deg)}}
+.katti{margin-top:18px;color:#ffd0e0;animation:shake .6s 1s 3}
+.code{margin:12px auto 0;display:inline-block;padding:10px 24px;border-radius:16px;border:1.5px dashed #ff8fab;background:rgba(0,0,0,.25);font-size:1.6rem;font-weight:600;letter-spacing:5px}
+#message{margin-top:18px;min-height:120px;white-space:pre-line}
+.empty{border:1.5px dashed rgba(255,255,255,.35);border-radius:18px;display:flex;align-items:center;justify-content:center;opacity:.6}
+#typed{white-space:pre-line;min-height:260px;font-size:1.02rem}
+.fx{position:fixed;pointer-events:none;z-index:5;animation:burst 1.8s ease-out forwards}
+@keyframes burst{to{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
+
+/* glow, orbs, moon */
+.orb{position:fixed;width:55vmax;height:55vmax;border-radius:50%;filter:blur(60px);opacity:.35;pointer-events:none;animation:drift 16s ease-in-out infinite alternate}
+.orb.a{background:radial-gradient(#ff4f9a,transparent 70%);top:-20vmax;left:-20vmax}
+.orb.b{background:radial-gradient(#8a5cff,transparent 70%);bottom:-22vmax;right:-20vmax;animation-delay:-8s}
+@keyframes drift{to{transform:translate(10vmax,8vmax) scale(1.2)}}
+.moon{position:fixed;top:18px;right:22px;font-size:2.4rem;filter:drop-shadow(0 0 18px #ffe9a8);animation:float 5s ease-in-out infinite;pointer-events:none}
+@keyframes float{50%{transform:translateY(10px) rotate(-8deg)}}
+.card{position:relative;background:linear-gradient(160deg,rgba(255,255,255,.16),rgba(255,255,255,.04))}
+.card::before{content:"";position:absolute;inset:-2px;border-radius:inherit;padding:2px;pointer-events:none;
+  background:linear-gradient(120deg,#ff8fab,#ffd6a5,#b58cff,#ff5f9e,#ff8fab);background-size:300% 100%;animation:flow 6s linear infinite;
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+@keyframes flow{to{background-position:300% 0}}
+.card h1,.card h2{background:linear-gradient(90deg,#fff,#ffc2dc,#ffe3b0,#ffc2dc,#fff);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;
+  text-shadow:none;filter:drop-shadow(0 0 12px rgba(255,120,185,.7));animation:flow 5s linear infinite}
+.card h1.rise{animation:rise .9s ease .4s forwards,flow 5s linear infinite}
+.card h2.rise{animation:rise .9s ease 1.3s forwards,flow 5s linear infinite}
+/* colour emojis must not be clipped by the gradient text */
+h1 .e,h2 .e{-webkit-text-fill-color:initial}
+.big,.cry{width:120px;height:120px;line-height:120px;border-radius:50%;background:radial-gradient(circle,rgba(255,143,171,.45),rgba(255,143,171,.06) 70%);position:relative}
+.big{font-size:4rem;margin-bottom:12px}.cry{font-size:4.4rem}
+.big::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #ff8fab;animation:ring 2s ease-out infinite}
+@keyframes ring{from{transform:scale(.8);opacity:.9}to{transform:scale(1.4);opacity:0}}
+button:not(.ghost){position:relative;overflow:hidden}
+button:not(.ghost)::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;transform:skewX(-20deg);
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);animation:shine 2.8s infinite}
+@keyframes shine{60%,100%{left:130%}}
+#dots i{font-style:normal;font-size:1.3rem;margin:0 4px;color:rgba(255,255,255,.22);display:inline-block;transition:.4s}
+#dots i.lit{color:#ff6fa8;text-shadow:0 0 12px #ff6fa8;transform:scale(1.25)}
+#dots{margin-top:14px}
+#typed{background:rgba(0,0,0,.2);border-radius:20px;padding:18px 14px}
+
+/* extra motion */
+.card.on{animation:flip 1s cubic-bezier(.2,.9,.3,1.2) both}
+@keyframes flip{from{opacity:0;filter:blur(12px);transform:perspective(900px) rotateX(35deg) translateY(70px) scale(.85)}to{opacity:1;filter:none;transform:none}}
+.card.on>p:not(.rise):not(#typed),.card.on>button,.card.on>form,.card.on>.code,.card.on>#dots{animation:pop .7s .35s cubic-bezier(.2,.9,.3,1.3) backwards}
+.card.on>button~button{animation-delay:.55s}
+.card.on>.rise{animation:rise .9s ease forwards}
+.card.on>h1.rise{animation:rise .9s ease .4s forwards,flow 5s linear infinite}
+.card.on>h2.rise{animation:rise .9s ease 1.3s forwards,flow 5s linear infinite}
+.card.on>p.rise{animation-delay:2.2s}.card.on>button.rise{animation-delay:3s}
+@keyframes pop{from{opacity:0;scale:.6;translate:0 24px}}
+.card.on>.big{animation:drop 1s cubic-bezier(.3,1.6,.5,1) both,beat 1.3s 1s infinite}
+@keyframes drop{from{opacity:0;transform:translateY(-60px) rotate(-25deg) scale(.3)}}
+#yes,#pbtn{animation:pulse 1.4s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 12px rgba(255,95,158,0),0 8px 34px rgba(255,95,158,.9);scale:1.05}}
+#good span{display:block;font:700 1.8rem 'Dancing Script',cursive;text-shadow:0 0 16px #ff6fa8;animation:pop .8s cubic-bezier(.2,.9,.3,1.6) both}
+#good span+span{animation-delay:.7s;font-size:1.5rem}
+.petal{position:fixed;top:-40px;pointer-events:none;z-index:0;opacity:.8;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(var(--x),110vh) rotate(540deg)}}
+.shoot{position:fixed;width:110px;height:2px;pointer-events:none;background:linear-gradient(90deg,#fff,transparent);transform:rotate(-30deg);animation:shoot 1.2s ease-out forwards}
+@keyframes shoot{from{translate:0 0;opacity:1}to{translate:-320px 190px;opacity:0}}
+#message:not(.empty){background:rgba(0,0,0,.2);border-radius:20px;padding:20px 14px;line-height:1.8}
+.caret{display:inline-block;width:2px;height:1.1em;margin:0 -1px;vertical-align:text-bottom;background:#ff8fab;animation:blink .8s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+</style>
+<style>
+/* phone speed: drop the effects that repaint every frame */
+body{animation:none}
+.orb{animation:none;filter:none;opacity:.25}
+.card{backdrop-filter:none;-webkit-backdrop-filter:none}
+.card::before{animation:none}
+.card h1,.card h2{animation:none;filter:none}
+.card h1.rise,.card.on>h1.rise{animation:rise .9s ease .4s forwards}
+.card h2.rise,.card.on>h2.rise{animation:rise .9s ease 1.3s forwards}
+.card.on{animation:in .5s ease both}
+button:not(.ghost)::after{display:none}
+.moon{animation:none}
+#yes,#pbtn{animation:beat 1.6s infinite}
+.petal{will-change:transform}
+.petal:nth-of-type(n+7){display:none}
+.shoot{display:none}
+</style>
+</head>
+<body>
+<div class="orb a"></div><div class="orb b"></div>
+<canvas id="sky"></canvas>
+<div class="moon">🌙</div>
+<main>
+
+  <section class="card on" id="hello">
+    <div class="big">💌</div>
+    <h1 class="rise" style="animation-delay:.4s">Hii Azquu ❤️</h1>
+    <h2 class="rise" style="animation-delay:1.3s">( My Queen 👑 )</h2>
+    <p class="rise" style="animation-delay:2.2s">A special msg for you...</p>
+    <button class="rise" style="animation-delay:3s" data-go="lock">Open it ✨</button>
+  </section>
+
+  <section class="card" id="lock">
+    <div class="big">🔐</div>
+    <h2>First, enter the password</h2>
+    <p class="hint">Hint: the day we first started chatting 😊</p>
+    <form id="form">
+      <input id="pass" inputmode="numeric" maxlength="10" placeholder="DDMMYYYY" autocomplete="off" aria-label="Password">
+      <p id="err" aria-live="polite"></p>
+      <button>Unlock 💗</button>
+      <button type="button" class="ghost" data-go="gaveup">I give up 🏳️</button>
+    </form>
+  </section>
+
+  <section class="card" id="gaveup">
+    <div class="cry">😭</div>
+    <h2>Azquu... u forgot??</h2>
+    <p>Our first chat day?! 💔<br>My heart is crying right now...</p>
+    <h2 class="katti">Katti Azquu 😤🤙</h2>
+    <p>Okay fine... I can't stay angry at u 🙄<br>The password is</p>
+    <div class="code">24112025</div>
+    <p class="hint">24 Nov 2025 ❤️</p>
+    <button data-go="lock">Sorryy, now let me open 🥺</button>
+  </section>
+
+  <section class="card" id="letter">
+    <div class="big">💖</div>
+    <h2>For my Queen</h2>
+    <div id="message" class="empty"></div>
+    <button data-go="tease">What I'm feeling right now 🫣</button>
+  </section>
+
+  <section class="card" id="tease">
+    <div class="big" id="face">🤨</div>
+    <h2 id="ask"></h2>
+    <div id="dots"></div>
+    <button id="yes"></button>
+    <button id="no" class="ghost"></button>
+  </section>
+
+  <section class="card" id="final">
+    <div class="big">🥺</div>
+    <h2>I miss u, Azquu</h2>
+    <p id="typed"></p>
+    <button data-go="promise">One more thing... 🤫</button>
+    <button class="ghost" data-go="hello">Read again 🔁</button>
+  </section>
+
+  <section class="card" id="promise">
+    <div class="big" id="pface">🤫</div>
+    <h2 id="pask"></h2>
+    <button id="pbtn"></button>
+  </section>
+
+  <section class="card" id="caught">
+    <div class="big">😜</div>
+    <h2>Hehehe, caught u!</h2>
+    <p>U promised. Pakka pakka promised 🤭<br>So from tomorrow u will do <b>breakfast</b> 🍳🥞🥛</p>
+    <p>No excuses, no "I'm not hungry" 😤<br>A Queen never breaks her promise 👑</p>
+    <button id="okay">Okayyy, I will 🙄❤️</button>
+    <p id="good" aria-live="polite"></p>
+  </section>
+
+</main>
+
+<script>
+// ✏️ PASTE YOUR MAIN MESSAGE BETWEEN THE BACKTICKS
+const MESSAGE = `My dear Queen ❤️
+
+I am really, really lucky to have such a good-hearted, understanding, caring, loving, patient and incredible partner in my life.
+
+Azqa, I really want you in my life.
+Sorry... I really NEED you in my life.
+In this duniya and in the aakhirah ❤️
+
+May Allah fill our relationship with barakah, endless love, mercy and happiness.
+May He always protect us, keep our hearts connected, and make us a source of peace and goodness for each other.
+
+May Allah bless us with a beautiful life together 🤲
+
+Alhamdulillah for you, my Queen ❤️`;
+
+const FINAL = `I really miss u a lot, a lot, a lot 🥺
+
+Bby, ur my only best friend 🫶
+my partner 💑
+my other half 💞
+
+Baccha 🧸, plz take care of urself.
+Eat on time, sleep well, and keep smiling 🌸
+
+I really, really miss u a lot.
+
+I pray to Allah that He takes care of you and keeps you safe, every time, everywhere 🤲
+Ameen ❤️`;
+
+const PASSWORD = "24112025";
+const $ = id => document.getElementById(id);
+
+if (MESSAGE.trim()) { $("message").textContent = MESSAGE; $("message").classList.remove("empty"); }
+else $("message").textContent = "Your message will appear here 💌";
+
+let typer;
+function show(id) {
+  clearInterval(typer);
+  document.querySelectorAll(".card").forEach(c => c.classList.toggle("on", c.id === id));
+  if (id === "lock") { $("pass").value = ""; $("err").textContent = ""; }
+  if (id === "tease") { step = 0; ask(); }
+  if (id === "final") type($("typed"), FINAL, 55);
+  if (id === "letter" && MESSAGE.trim()) {
+    const next = document.querySelector("#letter button");
+    next.style.visibility = "hidden";
+    type($("message"), MESSAGE, 45, () => next.style.visibility = "");
+  }
+  if (id === "promise") { pstep = 0; promise(); }
+  if (id === "caught") { $("good").textContent = ""; burst(["🍳","🥞","🥛","🍓"], 70); }
+  scrollTo(0, 0);
+}
+document.querySelectorAll("[data-go]").forEach(b => b.onclick = () => show(b.dataset.go));
+
+const oops = [
+  "Noo Azquu, that's not it! Try harder 😤",
+  "Again wrong?? 🙄",
+  "Think think... it's OUR day 🥲",
+  "Small clue: it was in November 2025 👀"
+];
+let wrong = 0;
+$("form").onsubmit = e => {
+  e.preventDefault();
+  if ($("pass").value.replace(/\D/g, "") === PASSWORD) { show("letter"); burst(["💗","💖","✨","🌸"], 60); return; }
+  $("err").textContent = oops[wrong++ % oops.length];
+  const c = $("lock"); c.classList.remove("shake"); void c.offsetWidth; c.classList.add("shake");
+  $("pass").value = "";
+};
+
+const steps = [
+  ["Do you really wanna know? 🤭", "Yes", "No", "🤨"],
+  ["Really?? 👀", "Yesss", "Maybe", "😏"],
+  ["Pakka? Confirm? 🧐", "Confirm!", "Let me think", "🧐"],
+  ["U sure ur heart can handle it? 💓", "Yes it can!", "Scared", "😳"],
+  ["Hehe... loading feelings... 99% ⏳", "Show me nowww 😤", "Cancel", "😜"],
+  ["Last last chance... sure sure? 🙈", "YESSSS 😭❤️", "No", "🥹"]
+];
+let step = 0, dodges = 0;
+function ask() {
+  const [q, y, n, f] = steps[step];
+  $("ask").textContent = q; $("yes").textContent = y; $("no").textContent = n; $("face").textContent = f;
+  $("dots").innerHTML = steps.map((_, i) => `<i class="${i <= step ? "lit" : ""}">♥</i>`).join("");
+  $("no").style.transform = ""; $("yes").style.padding = `${14 + step}px ${30 + step * 3}px`;
+}
+$("yes").onclick = () => {
+  if (++step < steps.length) ask();
+  else { show("final"); burst(["❤️","💕","💞","🌹"], 90); }
+};
+// the "no" button runs away
+function dodge(e) {
+  e.preventDefault();
+  const side = dodges++ % 2 ? 1 : -1;
+  $("no").textContent = ["Hehe no 😜", "Can't catch me 🏃", "Press Yes na 🙄", "Nope 🙈"][dodges % 4];
+  $("no").style.transform = `translate(${side * (30 + Math.random() * 60)}px, ${Math.random() * 40 - 10}px)`;
+}
+$("no").onpointerenter = dodge;
+$("no").onclick = dodge;
+
+const promises = [
+  ["I wanna tell u one more thing... but first u have to promise me 🥺", "Promise 🤞", "🤫"],
+  ["Pakka promise?? 🧐", "Pakka promise 😌", "🧐"],
+  ["Pakka PAKKA promise??? 👀", "Pakka pakka promise 😤❤️", "👀"]
+];
+let pstep = 0;
+function promise() {
+  const [q, b, f] = promises[pstep];
+  $("pask").textContent = q; $("pbtn").textContent = b; $("pface").textContent = f;
+}
+$("pbtn").onclick = () => { if (++pstep < promises.length) promise(); else show("caught"); };
+$("okay").onclick = () => { $("good").innerHTML = "<span>Thats my gurllll 🥹❤️</span><span>Meri choti si pyaari si bacchii 🧸💗</span>"; burst(["❤️","💗","✨","🧸","🌸"], 90); setTimeout(() => burst(["💖","🎀","✨"], 60), 500); };
+
+// types text letter by letter; tap the text to show it all at once
+function type(el, text, speed, done) {
+  clearInterval(typer);
+  const chars = [...text], shown = document.createTextNode(""), caret = document.createElement("b"), rest = document.createElement("span");
+  caret.className = "caret"; rest.style.visibility = "hidden";   // hidden rest keeps the box from jumping
+  el.replaceChildren(shown, caret, rest);
+  let i = 0;
+  const draw = () => {
+    shown.textContent = chars.slice(0, i).join(""); rest.textContent = chars.slice(i).join("");
+    if (i >= chars.length) { clearInterval(typer); caret.remove(); el.onclick = null; if (done) done(); }
+  };
+  el.onclick = () => { i = chars.length; draw(); };
+  draw();
+  typer = setInterval(() => { i++; draw(); }, speed);
+}
+
+function burst(set, n) {
+  for (let i = 0; i < n; i++) {
+    const s = document.createElement("span");
+    s.className = "fx"; s.textContent = set[i % set.length];
+    s.style.cssText = `left:50%;top:50%;font-size:${14 + Math.random() * 22}px;--x:${(Math.random() - .5) * innerWidth}px;--y:${(Math.random() - .5) * innerHeight}px;--r:${(Math.random() - .5) * 500}deg`;
+    document.body.appendChild(s);
+    setTimeout(() => s.remove(), 1900);
+  }
+}
+
+// keep heading emojis in full colour
+document.querySelectorAll("h1,h2:not(#ask)").forEach(h => h.innerHTML = h.innerHTML.replace(/(\p{Extended_Pictographic}\uFE0F?)/gu, '<span class="e">$1</span>'));
+
+// little hearts wherever she taps
+addEventListener("pointerdown", e => {
+  for (let i = 0; i < 5; i++) {
+    const h = document.createElement("span");
+    h.className = "fx"; h.textContent = "💗";
+    h.style.cssText = `left:${e.clientX}px;top:${e.clientY}px;font-size:${10 + Math.random() * 10}px;--x:${(Math.random() - .5) * 90}px;--y:${-30 - Math.random() * 70}px;--r:${(Math.random() - .5) * 90}deg`;
+    document.body.appendChild(h);
+    setTimeout(() => h.remove(), 1800);
+  }
+});
+
+// falling petals and shooting stars
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  for (let i = 0; i < 14; i++) {
+    const p = document.createElement("span");
+    p.className = "petal"; p.textContent = ["🌸","🌹","✨","🦋"][i % 4];
+    p.style.cssText = `left:${Math.random() * 100}vw;font-size:${11 + Math.random() * 12}px;--x:${(Math.random() - .5) * 200}px;animation-duration:${8 + Math.random() * 9}s;animation-delay:${-Math.random() * 15}s`;
+    document.body.prepend(p);
+  }
+  setInterval(() => {
+    const s = document.createElement("i");
+    s.className = "shoot"; s.style.left = 30 + Math.random() * 70 + "vw"; s.style.top = Math.random() * 35 + "vh";
+    document.body.prepend(s); setTimeout(() => s.remove(), 1300);
+  }, 2800);
+}
+
+// floating hearts and twinkling stars
+const cv = $("sky"), x = cv.getContext("2d");
+let W, H;
+const size = () => { W = cv.width = innerWidth; H = cv.height = innerHeight; };
+size(); addEventListener("resize", size);
+const rnd = Math.random;
+const hearts = Array.from({length: 8}, () => ({x: rnd(), y: rnd(), s: 10 + rnd() * 20, v: .0005 + rnd() * .001, p: rnd() * 6}));
+const stars = Array.from({length: 25}, () => ({x: rnd(), y: rnd(), r: rnd() * 1.5 + .3, p: rnd() * 6}));
+(function draw(t) {
+  x.clearRect(0, 0, W, H);
+  stars.forEach(s => {
+    x.globalAlpha = .3 + .5 * Math.abs(Math.sin((t || 0) / 900 + s.p));
+    x.fillStyle = "#fff"; x.beginPath(); x.arc(s.x * W, s.y * H, s.r, 0, 7); x.fill();
+  });
+  x.globalAlpha = .45;
+  hearts.forEach(h => {
+    h.y -= h.v; if (h.y < -.05) { h.y = 1.05; h.x = rnd(); }
+    x.font = h.s + "px serif";
+    x.fillText("💗", h.x * W + Math.sin((t || 0) / 1200 + h.p) * 18, h.y * H);
+  });
+  requestAnimationFrame(draw);
+})();
+</script>
+</body>
+</html>
